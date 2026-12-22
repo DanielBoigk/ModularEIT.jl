@@ -42,7 +42,7 @@ makedocs(
     ],
 )
 
-# The theory wiki (Obsidian vault in `markdown/`) is rendered with Quartz by `site/build.sh`
+# The theory wiki (Obsidian vault in `markdown/`) is rendered by `site/build.sh`
 # into `build/wiki/`, so it is deployed together with the API docs.
 # Set BUILD_WIKI=false to skip this step (e.g. when Node.js is not installed).
 build_wiki = get(ENV, "BUILD_WIKI", "true") != "false"

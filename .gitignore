@@ -42,7 +42,7 @@ Manifest.toml
 *.vtk
 *.vtu
 
-# Quartz build artefacts (wiki site in site/)
+# Build artefacts (wiki site in site/)
 site/.quartz/
 site/public/
 
