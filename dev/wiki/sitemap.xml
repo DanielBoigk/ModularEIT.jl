@@ -1,562 +1,190 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Anatomy-of-an-EIT-Reconstruction</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Choosing-a-Linear-Solver</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Choosing-an-Optimizer</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Classical-and-Learned-Priors</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/From-Physics-to-Linear-Algebra</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Applications-of-EIT</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Complete-Electrode-Model</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Complex-Conductivity</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Conductivity-Equation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Continuity-Equation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Current-Patterns</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Electrical-Impedance-Tomography</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Electrode-Models</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Gap-Model</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Measurement-Protocols</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Ohm's-Law-in-Continuum-Form</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Point-Electrode-Model</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Quasi-Static-Approximation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Shunt-Model</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Tomographic-Imaging-Modalities</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-and-Thomson-Principles</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-to-Neumann-Map</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Forward-Map</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Green's-Identities</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Lax-Milgram-Theorem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Neumann-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Neumann-to-Dirichlet-Map</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Properties-of-the-Boundary-Operators</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Sobolev-and-Trace-Spaces</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Weak-Formulation-of-the-Conductivity-Equation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Anisotropic-Conductivities</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Bayesian-Inversion</loc>
-    <lastmod>2026-09-29T22:45:58.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Boundary-Determination</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Calder%C3%B3n-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Complex-Geometrical-Optics-Solutions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/D-bar-Method</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Decay-of-Boundary-Measurements</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Linearized-EIT-and-the-Sensitivity-Kernel</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Reconstruction-Algorithms-with-Guarantees</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Stability-of-the-Calder%C3%B3n-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Uniqueness-in-the-Calder%C3%B3n-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Well-Posedness</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Conductivity-Tensor</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Boundary-Operator</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Electrode-Models</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Fractional-Sobolev-Norms</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Enforcing-Dirichlet-Conditions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Grounding-of-the-Potential</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Null-Space-of-the-Neumann-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Numerical-Quadrature-and-Assembly</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Stiffness-Matrix</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Weighted-Stiffness-Matrix</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Algebraic-Multigrid</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</loc>
-    <lastmod>2026-11-16T18:57:08.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Krylov-Methods</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Conjugate-Gradient-Method</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Discrete-Cosine-Transform</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Fast-Solvers-on-Disk-Domains</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Fast-Solvers-on-Rectangular-Domains</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/LSQR</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/MINRES</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Projected-Cholesky-Factorization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Projected-Conjugate-Gradient</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/A-Posteriori-Error-Estimation-and-Adaptive-Meshing</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Adaptive-Meshing-in-EIT</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</loc>
-    <lastmod>2026-11-16T18:57:08.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/D%C3%B6rfler-Marking</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Goal-Oriented-Error-Estimation</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Hanging-Nodes</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</loc>
-    <lastmod>2026-11-07T17:47:41.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Numerical-Conformal-Mapping</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Residual-Estimator-for-the-Conductivity-Equation</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Zienkiewicz-Zhu-Estimator</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-Equation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-Method-for-the-Dirichlet-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-State-Method</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Automatic-Differentiation-vs-Adjoint-Methods</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Discretize-then-Optimize-vs-Optimize-then-Discretize</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Functional-Derivative-of-the-Data-Misfit</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Gradient-Representation-and-the-Riesz-Map</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Gradient-Testing</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Iterative-Reconstruction-Loop</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/KKT-Conditions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Kohn-Vogelius-Functional</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Lagrangian-Formulation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/PDE-Constrained-Optimization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Rules-of-the-Calculus-of-Variations</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/State-Equation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Choosing-the-Regularization-Parameter</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Data-Fidelity-Terms</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Implicit-Regularization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Parametrizations-of-the-Conductivity</loc>
-    <lastmod>2026-10-01T12:58:28.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Resolution-and-Confidence-Maps</loc>
-    <lastmod>2026-09-29T22:45:58.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Smoothed-Total-Variation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Spectral-Sobolev-Norms-on-Rectangles</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Tikhonov-Regularization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Total-Variation</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Truncated-SVD-Regularization</loc>
-    <lastmod>2026-09-29T23:08:20.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Variational-Regularization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/</loc>
-    <lastmod>2026-09-29T22:45:58.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/ADMM</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Box-Constraints-on-Conductivity</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Chambolle-Pock-Algorithm</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Gauss-Newton-Method</loc>
-    <lastmod>2026-10-01T08:43:23.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/L-BFGS-B</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/L-BFGS</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Levenberg-Marquardt-Method</loc>
-    <lastmod>2026-09-29T23:54:17.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Line-Search</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Nested-ADMM-Reconstruction</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Noise-Level-Stagnation-Test</loc>
-    <lastmod>2026-10-01T08:43:23.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Proximal-Operator</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Stochastic-and-Adaptive-Gradient-Methods</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Stopping-Criteria</loc>
-    <lastmod>2026-10-01T08:43:23.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/</loc>
-    <lastmod>2026-10-01T08:43:23.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Approximation-Error-Approach</loc>
-    <lastmod>2026-10-01T08:43:23.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Inverse-Crime</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Noise-Models-for-EIT-Data</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Spectral-Image-Corruption</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Synthetic-Conductivity-Data</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/</loc>
-    <lastmod>2026-09-30T17:15:18.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Deep-Equilibrium-Models</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Deep-Learning-for-EIT</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Energy-Based-Models</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Hallucinations-and-Uncertainty</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Input-Convex-Neural-Networks</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Langevin-Dynamics</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Learned-Regularization</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Manifold-Hypothesis</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Neural-ODEs</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Plug-and-Play-Priors</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Regularization-by-Denoising</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/U-Net</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Continuous-Limit-of-the-DDPM-Chain</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DDPM-Ancestral-Sampling</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DDPM-Forward-Process</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Denoising-Score-Matching</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DiffPIR</loc>
-    <lastmod>2026-09-30T08:13:06.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models-for-EIT</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models-on-Finite-Element-Spaces</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Posterior-Sampling</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Proximal-Operator</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Euler-Maruyama-Method</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Noise-Schedule</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Probability-Flow-ODE</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/RED-Diff</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Reverse-Time-SDE</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Score-Function</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Sinusoidal-Time-Embedding</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Tweedie's-Formula</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Variance-Preserving-SDE</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Conformal-Transplantation-of-Networks</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Dihedral-Group-D4</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Equivariant-Convolutions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Graph-Convolutions-on-Finite-Element-Meshes</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Invariant-Filter-Banks</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Invariant-and-Equivariant-Functions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Masked-and-Partial-Convolutions</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Networks-on-EIT-Domains</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Reynolds-Operator</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Symmetries-of-the-EIT-Problem</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/</loc>
-    <lastmod>2026-09-30T07:28:46.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Design-Principles-for-EIT-Solvers</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/EIT-Software-and-Solvers</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Open-Questions</loc>
-    <lastmod>2026-09-29T15:43:11.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Plasma-Nitrogen-Fixation-as-a-Moonshot</loc>
-    <lastmod>2026-09-30T08:52:09.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/</loc>
-    <lastmod>2026-09-30T07:42:18.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/Notation</loc>
-    <lastmod>2026-09-27T15:57:39.000Z</lastmod>
-  </url><url>
-    <loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/</loc>
-    <lastmod>2026-09-29T19:24:33.000Z</lastmod>
-  </url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Anatomy-of-an-EIT-Reconstruction</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Choosing-a-Linear-Solver</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Choosing-an-Optimizer</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/Classical-and-Learned-Priors</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/From-Physics-to-Linear-Algebra</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/00-Overviews/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Applications-of-EIT</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Complete-Electrode-Model</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Complex-Conductivity</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Conductivity-Equation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Continuity-Equation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Current-Patterns</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Electrical-Impedance-Tomography</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Electrode-Models</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Gap-Model</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Measurement-Protocols</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Ohm&#039;s-Law-in-Continuum-Form</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Point-Electrode-Model</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Quasi-Static-Approximation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Shunt-Model</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/Tomographic-Imaging-Modalities</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/01-Foundations-of-EIT/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-and-Thomson-Principles</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Dirichlet-to-Neumann-Map</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Forward-Map</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Green&#039;s-Identities</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Lax-Milgram-Theorem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Neumann-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Neumann-to-Dirichlet-Map</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Properties-of-the-Boundary-Operators</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Sobolev-and-Trace-Spaces</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Weak-Formulation-of-the-Conductivity-Equation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Anisotropic-Conductivities</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Bayesian-Inversion</loc><lastmod>2026-09-29T22:45:58.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Boundary-Determination</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Calder%C3%B3n-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Complex-Geometrical-Optics-Solutions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/D-bar-Method</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Decay-of-Boundary-Measurements</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Linearized-EIT-and-the-Sensitivity-Kernel</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Reconstruction-Algorithms-with-Guarantees</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Stability-of-the-Calder%C3%B3n-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Uniqueness-in-the-Calder%C3%B3n-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/Well-Posedness</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/03-The-Inverse-Problem/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Conductivity-Tensor</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Boundary-Operator</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Electrode-Models</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Discrete-Fractional-Sobolev-Norms</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Enforcing-Dirichlet-Conditions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Grounding-of-the-Potential</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Null-Space-of-the-Neumann-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Numerical-Quadrature-and-Assembly</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Stiffness-Matrix</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Weighted-Stiffness-Matrix</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Algebraic-Multigrid</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</loc><lastmod>2026-11-16T18:57:08.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Krylov-Methods</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Conjugate-Gradient-Method</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Discrete-Cosine-Transform</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Fast-Solvers-on-Disk-Domains</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Fast-Solvers-on-Rectangular-Domains</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/LSQR</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/MINRES</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Projected-Cholesky-Factorization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Projected-Conjugate-Gradient</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/A-Posteriori-Error-Estimation-and-Adaptive-Meshing</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Adaptive-Meshing-in-EIT</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</loc><lastmod>2026-11-16T18:57:08.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/D%C3%B6rfler-Marking</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Goal-Oriented-Error-Estimation</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Hanging-Nodes</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</loc><lastmod>2026-11-07T17:47:41.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Numerical-Conformal-Mapping</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Residual-Estimator-for-the-Conductivity-Equation</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Zienkiewicz-Zhu-Estimator</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-Equation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-Method-for-the-Dirichlet-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Adjoint-State-Method</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Automatic-Differentiation-vs-Adjoint-Methods</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Discretize-then-Optimize-vs-Optimize-then-Discretize</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Functional-Derivative-of-the-Data-Misfit</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Gradient-Representation-and-the-Riesz-Map</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Gradient-Testing</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Iterative-Reconstruction-Loop</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/KKT-Conditions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Kohn-Vogelius-Functional</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Lagrangian-Formulation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/PDE-Constrained-Optimization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/Rules-of-the-Calculus-of-Variations</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/State-Equation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/07-Adjoint-Gradients/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Choosing-the-Regularization-Parameter</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Data-Fidelity-Terms</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Implicit-Regularization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Parametrizations-of-the-Conductivity</loc><lastmod>2026-10-01T12:58:28.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Resolution-and-Confidence-Maps</loc><lastmod>2026-09-29T22:45:58.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Smoothed-Total-Variation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Spectral-Sobolev-Norms-on-Rectangles</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Tikhonov-Regularization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Total-Variation</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Truncated-SVD-Regularization</loc><lastmod>2026-09-29T23:08:20.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/Variational-Regularization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/08-Regularization/</loc><lastmod>2026-09-29T22:45:58.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/ADMM</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Box-Constraints-on-Conductivity</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Chambolle-Pock-Algorithm</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Gauss-Newton-Method</loc><lastmod>2026-10-01T08:43:23.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/L-BFGS</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/L-BFGS-B</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Levenberg-Marquardt-Method</loc><lastmod>2026-09-29T23:54:17.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Line-Search</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Nested-ADMM-Reconstruction</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Noise-Level-Stagnation-Test</loc><lastmod>2026-10-01T08:43:23.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Proximal-Operator</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Stochastic-and-Adaptive-Gradient-Methods</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/Stopping-Criteria</loc><lastmod>2026-10-01T08:43:23.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/09-Optimization/</loc><lastmod>2026-10-01T08:43:23.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Approximation-Error-Approach</loc><lastmod>2026-10-01T08:43:23.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Inverse-Crime</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Noise-Models-for-EIT-Data</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Spectral-Image-Corruption</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/Synthetic-Conductivity-Data</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/10-Data-and-Noise/</loc><lastmod>2026-09-30T17:15:18.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Deep-Equilibrium-Models</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Deep-Learning-for-EIT</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Energy-Based-Models</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Hallucinations-and-Uncertainty</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Input-Convex-Neural-Networks</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Langevin-Dynamics</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Learned-Regularization</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Manifold-Hypothesis</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Neural-ODEs</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Plug-and-Play-Priors</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/Regularization-by-Denoising</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/U-Net</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/11-Learned-Priors/</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Continuous-Limit-of-the-DDPM-Chain</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DDPM-Ancestral-Sampling</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DDPM-Forward-Process</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Denoising-Score-Matching</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/DiffPIR</loc><lastmod>2026-09-30T08:13:06.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models-for-EIT</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Models-on-Finite-Element-Spaces</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Posterior-Sampling</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Diffusion-Proximal-Operator</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Euler-Maruyama-Method</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Noise-Schedule</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Probability-Flow-ODE</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/RED-Diff</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Reverse-Time-SDE</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Score-Function</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Sinusoidal-Time-Embedding</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Tweedie&#039;s-Formula</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/Variance-Preserving-SDE</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/12-Diffusion-Models/</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Conformal-Transplantation-of-Networks</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Dihedral-Group-D4</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Equivariant-Convolutions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Graph-Convolutions-on-Finite-Element-Meshes</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Invariant-Filter-Banks</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Invariant-and-Equivariant-Functions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Masked-and-Partial-Convolutions</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Networks-on-EIT-Domains</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Reynolds-Operator</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/Symmetries-of-the-EIT-Problem</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/13-Geometric-Learning/</loc><lastmod>2026-09-30T07:28:46.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Design-Principles-for-EIT-Solvers</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/EIT-Software-and-Solvers</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Open-Questions</loc><lastmod>2026-09-29T15:43:11.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/Plasma-Nitrogen-Fixation-as-a-Moonshot</loc><lastmod>2026-09-30T08:52:09.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/14-Outlook/</loc><lastmod>2026-09-30T07:42:18.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/Notation</loc><lastmod>2026-09-27T15:57:39.000Z</lastmod></url>
+<url><loc>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/</loc><lastmod>2026-09-29T19:24:33.000Z</lastmod></url>
+</urlset>

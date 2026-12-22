@@ -1,70 +1,79 @@
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
-    <channel>
-      <title>ModularEIT Wiki</title>
-      <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki</link>
-      <description>Last 10 notes on ModularEIT Wiki</description>
-      <generator>Quartz -- quartz.jzhao.xyz</generator>
-      <item>
-    <title>Block Conjugate Gradient</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</guid>
-    <description><![CDATA[ The block conjugate gradient method (O’Leary 1980) solves A X = B for s right-hand sides simultaneously. ]]></description>
-    <pubDate>Mon, 16 Nov 2026 18:57:08 GMT</pubDate>
-  </item><item>
-    <title>Coarsening of Bisection Meshes</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</guid>
-    <description><![CDATA[ Coarsening a mesh produced by Newest Vertex Bisection (NVB) undoes bisections. ]]></description>
-    <pubDate>Mon, 16 Nov 2026 18:57:08 GMT</pubDate>
-  </item><item>
-    <title>Newest Vertex Bisection</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</guid>
-    <description><![CDATA[ Newest vertex bisection (NVB) refines triangular meshes without creating Hanging Nodes. ]]></description>
-    <pubDate>Sat, 07 Nov 2026 17:47:41 GMT</pubDate>
-  </item><item>
-    <title>Conformal Invariance of the Conductivity Equation</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</guid>
-    <description><![CDATA[ In two dimensions the Conductivity Equation is invariant under conformal maps. ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>Boundary Mass and Stiffness Matrices</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</guid>
-    <description><![CDATA[ Boundary data (voltages f, currents g) are functions on \partial\Omega. ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>Galerkin Method</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</guid>
-    <description><![CDATA[ A Galerkin method approximates a variational problem \text{find } u\in V:\quad a(u,v) = \ell(v)\quad\forall v\in V by replacing the infinite-dimensional space V with a finite-dimensional subspace V_h = \operatorname{span}\{\varphi_1,\dots,\varphi_n\}. ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>L2 Projection</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</guid>
-    <description><![CDATA[ The L^2 projection of a function w onto a finite element space V_h=\operatorname{span}\{\varphi_i\} is the best approximation in L^2(\Omega): P_hw = \arg\min_{v_h\in V_h}\|w-v_h\|_{L^2} \quad\Longleftrightarrow\quad M\,\mathbf z = \mathbf b,\qquad b_i = \int_\Omega w\,\varphi_i\,\mathrm dx , with th... ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>Lagrange Finite Elements</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</guid>
-    <description><![CDATA[ Lagrange elements use piecewise polynomial basis functions defined by their values at nodes. ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>Mass Matrix</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</guid>
-    <description><![CDATA[ The mass matrix is the Gram matrix of the basis in L^2(\Omega): M_{ij} = \int_\Omega\varphi_i\,\varphi_j\,\mathrm dx . ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item><item>
-    <title>Pixel Images and Finite Element Functions</title>
-    <link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</link>
-    <guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</guid>
-    <description><![CDATA[ Learned priors, image denoisers and plots work with pixel images, while the forward problem works with finite element coefficients. ]]></description>
-    <pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
-  </item>
-    </channel>
-  </rss>
+<channel>
+<title>ModularEIT Wiki</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/</link>
+<description>Last 10 notes on ModularEIT Wiki</description>
+<generator>icosahedrite</generator>
+<item>
+<title>Block Conjugate Gradient</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/05-Linear-Solvers/Block-Conjugate-Gradient</guid>
+<description>The block conjugate gradient method (O’Leary 1980) solves A X = B for s right-hand sides simultaneously.</description>
+<pubDate>Mon, 16 Nov 2026 18:57:08 GMT</pubDate>
+</item>
+<item>
+<title>Coarsening of Bisection Meshes</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Coarsening-of-Bisection-Meshes</guid>
+<description>Coarsening a mesh produced by Newest Vertex Bisection (NVB) undoes bisections.</description>
+<pubDate>Mon, 16 Nov 2026 18:57:08 GMT</pubDate>
+</item>
+<item>
+<title>Newest Vertex Bisection</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/06-Meshes-and-Geometry/Newest-Vertex-Bisection</guid>
+<description>Newest vertex bisection (NVB) refines triangular meshes without creating Hanging Nodes.</description>
+<pubDate>Sat, 07 Nov 2026 17:47:41 GMT</pubDate>
+</item>
+<item>
+<title>Conformal Invariance of the Conductivity Equation</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/02-The-Forward-Problem/Conformal-Invariance-of-the-Conductivity-Equation</guid>
+<description>In two dimensions the Conductivity Equation is invariant under conformal maps.</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>Boundary Mass and Stiffness Matrices</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Boundary-Mass-and-Stiffness-Matrices</guid>
+<description>Boundary data (voltages f, currents g) are functions on \partial\Omega.</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>Galerkin Method</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Galerkin-Method</guid>
+<description>A Galerkin method approximates a variational problem \text{find } u\in V:\quad a(u,v) = \ell(v)\quad\forall v\in V by replacing the infinite-dimensional space V with a finite-dimensional subspace V_h = \operatorname{span}\{\varphi_1,\dots,\varphi_n\}.</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>L2 Projection</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/L2-Projection</guid>
+<description>The L^2 projection of a function w onto a finite element space V_h=\operatorname{span}\{\varphi_i\} is the best approximation in L^2(\Omega): P_hw = \arg\min_{v_h\in V_h}\|w-v_h\|_{L^2} \quad\Longleftrightarrow\quad M\,\mathbf z = \mathbf b,\qquad b_i = \int_\Omega w\,\varphi_i\,\mathrm dx , with th...</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>Lagrange Finite Elements</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Lagrange-Finite-Elements</guid>
+<description>Lagrange elements use piecewise polynomial basis functions defined by their values at nodes.</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>Mass Matrix</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Mass-Matrix</guid>
+<description>The mass matrix is the Gram matrix of the basis in L^2(\Omega): M_{ij} = \int_\Omega\varphi_i\,\varphi_j\,\mathrm dx .</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+<item>
+<title>Pixel Images and Finite Element Functions</title>
+<link>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</link>
+<guid>https://danielboigk.github.io/ModularEIT.jl/dev/wiki/04-Finite-Elements/Pixel-Images-and-Finite-Element-Functions</guid>
+<description>Learned priors, image denoisers and plots work with pixel images, while the forward problem works with finite element coefficients.</description>
+<pubDate>Thu, 01 Oct 2026 12:58:28 GMT</pubDate>
+</item>
+</channel>
+</rss>
