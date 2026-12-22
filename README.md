@@ -135,7 +135,7 @@ the documentation build runs them and generates the pages and notebooks.
 | `examples/` | Tutorials as Literate.jl scripts (rendered into the documentation and notebooks) |
 | `docs/` | Documenter.jl API documentation; the build also renders the wiki and checks the links between both |
 | `markdown/` | The theory wiki (an Obsidian vault) |
-| `site/` | Quartz, which renders the wiki as a website |
+| `site/` | Renders the wiki as a website |
 
 ## License
 

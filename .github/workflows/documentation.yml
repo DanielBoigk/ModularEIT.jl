@@ -1,6 +1,6 @@
 name: Documentation
 
-# Builds the Documenter API docs (docs/) and the Quartz wiki (markdown/ via site/)
+# Builds the Documenter API docs (docs/) and the wiki (markdown/ via site/)
 # and deploys both to the gh-pages branch: API docs at /dev/, wiki at /dev/wiki/.
 #
 # Only runs when the published sites can change: pushes to master that touch the sources of
@@ -37,9 +37,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0 # Quartz uses git history for the wiki's created/modified dates
+          fetch-depth: 0 # git history gives the wiki's created/modified dates
       # the wiki is built by site/build.sh (called from docs/make.jl), which fetches
-      # MathStruct's Quartz and installs its dependencies
+      # icosahedrite (MathStruct's site engine) and installs its dependencies
       - uses: actions/setup-node@v4
         with:
           node-version: 22
